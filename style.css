@@ -1,0 +1,259 @@
+/* ==========================
+   CODE OFF 2026
+   Operation Access
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Share Tech Mono', monospace;
+    background:#050505;
+    color:#00ff88;
+    overflow-y: auto; /* Allows vertical scrolling when content expands */
+}
+
+/* Background */
+
+#background{
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at top,#00381f 0%,transparent 55%),
+        radial-gradient(circle at bottom,#001a10 0%,transparent 45%),
+        #050505;
+    z-index:-2;
+}
+
+/* Subtle scan lines */
+
+body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background:repeating-linear-gradient(
+        to bottom,
+        rgba(255,255,255,.02) 0px,
+        rgba(255,255,255,.02) 1px,
+        transparent 2px,
+        transparent 4px
+    );
+    animation:flicker .18s infinite;
+    z-index:-1;
+}
+
+@keyframes flicker{
+    0%{opacity:.08;}
+    50%{opacity:.12;}
+    100%{opacity:.08;}
+}
+
+/* ===================== */
+
+.terminal{
+
+    width:min(900px,92%);
+    margin:40px auto;
+
+    padding:35px;
+
+    border:1px solid #00ff88;
+
+    border-radius:12px;
+
+    background:rgba(0,15,8,.92);
+
+    box-shadow:
+        0 0 20px rgba(0,255,136,.15),
+        0 0 60px rgba(0,255,136,.05);
+
+    min-height:85vh;
+
+    overflow:auto;
+}
+
+/* ===================== */
+
+.logo{
+
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.logo h1{
+
+    font-size:3rem;
+
+    color:#00ff88;
+
+    text-shadow:
+        0 0 12px #00ff88;
+}
+
+.logo p{
+
+    margin-top:10px;
+
+    color:#7effc4;
+
+    letter-spacing:2px;
+
+    font-size:1rem;
+}
+
+/* ===================== */
+
+.progress-container{
+
+    width:100%;
+
+    height:10px;
+
+    border-radius:20px;
+
+    background:#111;
+
+    overflow:hidden;
+
+    margin-bottom:35px;
+}
+
+.progress-bar{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        #00ff88,
+        #00ffaa
+    );
+
+    transition:width .6s ease;
+}
+
+/* ===================== */
+
+.terminal-text{
+
+    font-size:1.05rem;
+
+    line-height:1.8;
+}
+
+.warning{
+
+    color:#00ffaa;
+
+    font-weight:bold;
+
+    text-shadow:0 0 10px #00ffaa;
+}
+
+/* ===================== */
+
+button{
+
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    font-family:inherit;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    color:#050505;
+
+    background:#00ff88;
+
+    border:none;
+
+    border-radius:8px;
+
+    transition:.25s;
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 0 15px #00ff88;
+}
+
+/* ===================== */
+
+.hidden{
+
+    display:none;
+}
+
+/* ===================== */
+
+input{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:12px;
+
+    font-family:inherit;
+
+    font-size:1rem;
+
+    background:#111;
+
+    color:#00ff88;
+
+    border:1px solid #00ff88;
+
+    border-radius:6px;
+
+    outline:none;
+}
+
+input:focus{
+
+    box-shadow:0 0 12px rgba(0,255,136,.35);
+}
+
+/* ===================== */
+
+.success{
+
+    color:#5dffb0;
+}
+
+.error{
+
+    color:#ff6262;
+}
+
+/* ===================== */
+
+@media(max-width:700px){
+
+.logo h1{
+
+    font-size:2rem;
+}
+
+.terminal{
+
+    padding:20px;
+}
+
+button{
+
+    width:100%;
+}
+
+}
