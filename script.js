@@ -293,7 +293,7 @@ function showSuccessScreen() {
         </p>
         <br>
         <p>
-            Congratulations! You have successfully completed the <strong>Code Off 2026 Opening Challenge.</strong>
+            Congratulations! You have successfully completed the <strong>Code Off 2026 Closing Challenge.</strong>
         </p>
         <br>
 
@@ -353,7 +353,7 @@ function showSuccessScreen() {
         </div>
 
         <p>Then email your verification file directly to the organizers at:</p>
-        <p style="color: #7effc4; font-size: 1.1rem; margin: 10px 0; font-weight: bold;">codeoff2025@gmail.com</p>
+        <p style="color: #7effc4; font-size: 1.1rem; margin: 10px 0; font-weight: bold;">geekulchaBCi@gmail.com</p>
         
         <p>Ensure your submission bundle strictly contains:</p>
         <ul style="margin-left: 30px; line-height: 2; margin-top: 10px; text-align: left;">
@@ -366,7 +366,7 @@ function showSuccessScreen() {
 
         <br>
         <p style="font-style: italic; color: #7effc4;">
-            Once verified by the administrative panel, your credentials will be whitelisted, unlocking immediate system access to <strong>Week 1</strong> of the Code Off tournament pipeline.
+            Once verified by the administrative panel, your credentials will be whitelisted, while the judges make the final review. A massive congratulations to the winners, and from the GKSS Team,<strong>Thank You</strong> for participating in the 2026 Code Off Challenge. Until we meet again...
         </p>
         <br><br>
 
